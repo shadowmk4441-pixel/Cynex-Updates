@@ -1,1 +1,7 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
+<item>
+    <version>1.0.0.0</version>
+    <url>YOUR_EXE_DOWNLOAD_LINK_HERE</url>
+    <changelog>https://github.com/shadowmk4441-pixel/Cynex-Updates/releases</changelog>
+    <mandatory>false</mandatory>
+</item>
